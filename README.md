@@ -62,11 +62,8 @@ No conjunto, renda, frota e densidade se concentram no Sudeste, Sul e Centro-Oes
 | Arquivo | Descrição |
 |---|---|
 | `analise_ibge.R` | Script em R com a ingestão, a limpeza e as quatro consultas SQL |
-| `relatorio_ibge_sql.pdf` | Relatório completo com as queries, tabelas de resultado e a interpretação de cada desafio |
-| `apresentacao_ibge_sql.pdf` | Slides da apresentação do trabalho |
-| `enunciado_projeto.pdf` | Enunciado do projeto prático (proposta da professora) |
 
-> Observação: o arquivo `IBGE_Estatisicas_Brasil.csv` não está versionado aqui. Ele é baixado direto do portal do IBGE (seção de estatísticas por unidade federativa) e deve ficar na mesma pasta do script.
+> Observação: o arquivo `IBGE_Estatisicas_Brasil.csv` não está versionado aqui. Ele é baixado direto do portal do IBGE (seção de estatísticas por unidade federativa) e deve ficar na mesma pasta do script. O relatório completo e os slides da apresentação foram entregues à parte.
 
 ## Como rodar
 
